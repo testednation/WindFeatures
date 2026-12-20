@@ -103,3 +103,13 @@ Symbol servers hold debug symbols, not feature files.
 
 - Requires administrator rights (the manifest asks for them).
 - Not affiliated with Microsoft.
+
+<!-- latest-release:start -->
+## Latest release: 0.1
+
+Released 2026-12-16. [Release notes](https://gitlab.com/ibay770/windfeatures/-/releases/0.1)
+
+Downloads:
+- [WinFeatures-1.0.zip](https://gitlab.com/api/v4/projects/90404539/packages/generic/windfeatures/0.1/WinFeatures-1.0.zip)
+
+<!-- latest-release:end -->
