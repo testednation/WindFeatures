@@ -113,3 +113,5 @@ Downloads:
 - [WinFeatures-1.0.zip](https://gitlab.com/api/v4/projects/90404539/packages/generic/windfeatures/0.1/WinFeatures-1.0.zip)
 
 <!-- latest-release:end -->
+
+**Mirrors:** [GitHub](https://github.com/testednation/WindFeatures) · [GitLab](https://gitlab.com/ibay770/windfeatures) · [GitFlic](https://gitflic.ru/project/ibay770/windfeatures)
